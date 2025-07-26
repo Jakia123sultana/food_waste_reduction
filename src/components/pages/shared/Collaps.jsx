@@ -13,7 +13,7 @@ export default function Collaps() {
           <div className="collapse collapse-arrow border-yellow-500 border-2">
             <input type="radio" name="my-accordion-2" />
             <div className="collapse-title text-xl font-medium">
-              How can I request to become a Charity?
+              How can I request to become a ?
             </div>
             <div className="collapse-content">
               <p>
