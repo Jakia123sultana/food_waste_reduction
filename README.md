@@ -10,7 +10,7 @@ A fully responsive MERN-stack frontend built with React, TailwindCSS, and TanSta
 
 ## 💻 GitHub Repository
 
-* **Client Side:** \[GitHub Client Repo Link]
+* **Client Side:** \[[GitHub Client Repo Link](https://github.com/Programming-Hero-Web-Course4/b11a12-client-side-Jakia123sultana/)]
 
 ---
 
