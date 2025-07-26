@@ -48,15 +48,22 @@ A fully responsive MERN-stack frontend built with React, TailwindCSS, and TanSta
 
 ```
 src/
-├── assets/             # Images, icons, etc.
-├── components/         # Reusable UI components
-├── hooks/              # Custom hooks (useAuth, useAxiosSecure)
-├── layouts/            # Dashboard, Main Layout
-├── pages/              # Route-specific pages
-├── routes/             # All route configs
-├── context/            # AuthProvider and context
-├── App.jsx
-└── main.jsx
+├── Authentication/       # Login, Register components
+├── Dashboard/            # Role-based dashboard components
+├── Forbidden/            # Access denied pages
+├── Provider/             # AuthContext or other providers
+├── assets/               # Images, icons, etc.
+├── components/           # Reusable UI components
+├── firebase/             # Firebase config and setup
+├── hooks/                # Custom React hooks (useAuth, useAxiosSecure, etc.)
+├── layouts/              # Layout components (e.g., Main, Dashboard layout)
+├── router/               # React Router configurations
+├── App.css               # App-wide CSS
+├── App.jsx               # Main App component
+├── ComunityStories.jsx   # Standalone stories page
+├── index.css             # Global styles (Tailwind config, etc.)
+└── main.jsx              # Entry point (ReactDOM.render)
+
 ```
 
 
