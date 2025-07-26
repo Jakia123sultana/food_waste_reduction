@@ -21,9 +21,9 @@ const Login = () => {
                   Swal.fire("success", "Login Successfully");
                 navigate(from);
             })
-            .catch(error => console.log(error))
+            .catch(error => {console.log(error)
           Swal.fire("Error", "The password doesn’t match.", "error");
- 
+            })
 
            
     }
