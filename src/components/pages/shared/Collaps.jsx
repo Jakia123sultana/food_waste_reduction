@@ -17,7 +17,7 @@ export default function Collaps() {
             </div>
             <div className="collapse-content">
               <p>
-                You can request by filling out the Charity Role Request form and paying a one-time $25 fee via Stripe. Your request will be reviewed by the Admin.
+                You can request by filling out the Charity Role Request form and paying a one-time $25 fee via Stripe. Your request.
               </p>
             </div>
           </div>
