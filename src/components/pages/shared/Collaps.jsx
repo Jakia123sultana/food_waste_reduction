@@ -28,7 +28,7 @@ export default function Collaps() {
             </div>
             <div className="collapse-content">
               <p>
-               can manage their donations via the Restaurant Dashboard, including updating or deleting posts before they are verified or rejected by Admin.
+                Yes, restaurants can manage their donations via the Restaurant Dashboard, including updating or deleting posts before they are verified or rejected by Admin.
               </p>
             </div>
           </div>
