@@ -1,12 +1,84 @@
-# React + Vite
+# 🍽️ Local Food Waste Reduction Platform — Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A fully responsive MERN-stack frontend built with React, TailwindCSS, and TanStack Query. Users can browse food donations, request charity roles via Stripe, and interact with restaurants, charities, and admins through intuitive dashboards.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🌐 Live Website
 
-## Expanding the ESLint configuration
+* **Live Link:** \[To be provided]
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 💻 GitHub Repository
+
+* **Client Side:** \[GitHub Client Repo Link]
+
+---
+
+## 🚀 Key Features (Frontend Only)
+
+1. **Role-Based Dashboard Routes**: Dynamic dashboard routes for Users, Restaurants, Charities, and Admins.
+2. **Stripe Integration UI**: Secure and sleek donation/payment form using Stripe Elements.
+3. **Donation Listings**: Filtered, verified donations displayed with responsive card layouts.
+4. **Donation Favorites**: Save/unsave donations with real-time UI feedback.
+5. **Charity Role Request Form**: Interactive Stripe form with validation and status display.
+6. **CRUD Feedback**: SweetAlert2 and React Toastify integrated for success/error states.
+7. **Review System UI**: Add, view, and delete reviews with styled modal and timestamp.
+8. **Admin Controls UI**: Feature donation cards, manage roles, approve/reject requests.
+9. **Secure Route Protection**: JWT-based protected routes with token validation.
+10. **Responsive Design**: Mobile-first layouts, grid systems, and dark/light support.
+11. **Donation Analytics UI**: Charts via Recharts to visualize donation stats.
+12. **Firebase Auth**: Login/registration with email or Google.
+
+---
+
+## 🧰 Tech Stack
+
+* **React** (with Hooks & Router)
+* **Tailwind CSS + DaisyUI**
+* **TanStack Query**
+* **Stripe Elements (React)**
+* **Framer Motion**
+* **SweetAlert2 / React Toastify**
+* **Firebase Authentication**
+* **Recharts (for analytics)**
+
+---
+
+## 📁 Folder Structure (Frontend)
+
+```
+src/
+├── assets/             # Images, icons, etc.
+├── components/         # Reusable UI components
+├── hooks/              # Custom hooks (useAuth, useAxiosSecure)
+├── layouts/            # Dashboard, Main Layout
+├── pages/              # Route-specific pages
+├── routes/             # All route configs
+├── context/            # AuthProvider and context
+├── App.jsx
+└── main.jsx
+```
+
+
+
+
+
+## 🧪 Tested Features (Frontend)
+
+* [x] Private route protection after reload
+* [x] Stripe payment form renders and submits
+* [x] Toasts and alerts after actions (CRUD)
+* [x] Dashboard routes render based on user role
+* [x] All pages are mobile-friendly
+
+---
+
+## 📝 Notes
+
+* All protected routes persist via token handling.
+* No dummy content; all modals, alerts, and forms are functional.
+* Uses Axios interceptors for secure API calls.
+
+---
+
+> Built with ❤️ using React + Tailwind to empower local communities and reduce food waste.
