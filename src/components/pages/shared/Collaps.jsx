@@ -6,7 +6,7 @@ export default function Collaps() {
       <div>
         <h1 className="font-bold text-3xl text-yellow-700 text-center flex items-center justify-center gap-2 mt-8">
           <FaQuestionCircle className="text-yellow-700 size-14 mt-4" />
-        
+          Frequently Asked Questions
         </h1>
 
         <div className="container mx-auto space-y-5 mt-16 mb-16 rounded-2xl">
