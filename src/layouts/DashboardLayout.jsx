@@ -14,16 +14,19 @@ import {
   FaUsersCog,
   FaClipboardList,
   FaChartBar,
-  FaHome
+  FaHome,
+  FaBars,
+  FaTimes
 } from "react-icons/fa";
 import {MdRequestPage} from "react-icons/md";
 import useUserRole from "../hooks/useUserRole";
 import useAuth from "../hooks/useAuth";
+import { useState } from "react";
 
 export default function DashboardLayout() {
   const {role, roleLoading} = useUserRole();
   const {user} = useAuth();
-
+  const [isSidebarOpen, setIsSidebarOpen] = useState(false);
   const sidebarTitle = roleLoading
     ? "Dashboard"
     : role === "admin"
@@ -33,10 +36,23 @@ export default function DashboardLayout() {
     : role === "charity"
     ? "Charity Dashboard"
     : "User Dashboard";
-
+  const toggleSidebar = () => setIsSidebarOpen(!isSidebarOpen);
   return (
     <div className="flex min-h-screen">
-      <aside className="w-64 bg-[#1a1a1a]  text-white hover:text-white p-4">
+      {/* <aside className="w-64 bg-[#1a1a1a]  text-white hover:text-white p-4"> */}
+        <button
+        className="lg:hidden fixed top-4 left-4 z-50 bg-yellow-500 text-white p-2 rounded"
+        onClick={toggleSidebar}
+      >
+        {isSidebarOpen ? <FaTimes /> : <FaBars />}
+      </button>
+
+      {/* Sidebar */}
+      <aside
+        className={`fixed lg:static top-0 left-0 h-full lg:h-screen z-40 transform ${
+          isSidebarOpen ? "translate-x-0" : "-translate-x-full"
+        } lg:translate-x-0 transition-transform duration-300 ease-in-out bg-[#1a1a1a] w-64 text-white p-4`}
+      >
           <div className="flex items-center space-x-2 mb-6 gap-4">
           <img src="https://i.ibb.co/1YKg3XcX/foodwaste2.png" alt="Site Logo" className="w-12 h-12 rounded-full" />
           <span className="text-xl font-bold text-yellow-500">Food Waste Reduce</span>

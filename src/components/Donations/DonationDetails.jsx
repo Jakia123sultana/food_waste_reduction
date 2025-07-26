@@ -56,7 +56,7 @@ const DonationDetails = () => {
 
   if (isLoading) {
     return (
-      <div className="flex justify-center items-center ">
+      <div className="flex justify-center items-center flex-col-reverse ">
         <svg
           className="animate-spin h-10 w-10 text-yellow-600"
           xmlns="http://www.w3.org/2000/svg"
@@ -88,8 +88,8 @@ const DonationDetails = () => {
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.4 }}
     >
-      <div className="flex justify-around">
-        <div className="mr-15 w-1/2">
+      <div className="flex flex-col lg:flex-row gap-10">
+        <div className="mr-15 lg:w-1/2 w-full">
           <img
             src={donation.imageURL}
             alt={donation.title || "Donation"}
@@ -98,15 +98,15 @@ const DonationDetails = () => {
           <h2 className="text-2xl font-bold text-yellow-700 mt-4 mb-2">
             {donation.title}
           </h2>
-          <p className="text-xl font-semibold mt-4 mb-2">
+          <p className="text-base md:text-lg mt-2 text-gray-700">
             This donation includes {donation.foodType} with a quantity of{" "}
             {donation.quantity}, available for pickup from the restaurant{" "}
             {donation.restaurantName} between{" "}
             {donation.pickupWindow?.start} and {donation.pickupWindow?.end}.
           </p>
         </div>
-        <div>
-          <div className="flex gap-2">
+        <div className="w-full lg:w-1/2 flex flex-col gap-4">
+          <div className="space-y-2 text-gray-800">
             <p>
               <strong>Restaurant Name:</strong> {donation.restaurantName}
             </p>
