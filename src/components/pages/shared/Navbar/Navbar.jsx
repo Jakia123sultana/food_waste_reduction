@@ -8,6 +8,7 @@ import Swal from "sweetalert2";
 // import logo from '../../assets/knowledgeSharing.jpg'
 export default function Navbar() {
    const {user, logOut} = use(AuthContext);
+   console.log(user)
   const links = (
     <>
       <li>
@@ -128,25 +129,31 @@ const handleLogOut = () => {
             <div className="navbar-end gap-5">
               {user ? (
               <>
-                     <div className="dropdown dropdown-end  hidden lg:block">
-      <div tabIndex={0} role="button" className="btn btn-ghost btn-circle avatar">
-        <div className="w-10 rounded-full">
+                     <div className="dropdown dropdown-end  hidden lg:flex gap-6">
+    
+                
+      <div tabIndex={0} role="button" className="btn btn-ghost btn-circle avatar group relative">
+    <div className="w-10 rounded-full ">
           <img
             alt="Tailwind CSS Navbar component"
             src={user.photoURL}
             />
+             <span className="absolute hidden group-hover:block bg-black text-white text-xs rounded px-2 py-1 bottom-[-30px] left-1/2 transform -translate-x-1/2 whitespace-nowrap z-10 ">
+                {user?.displayName}
+              </span>
         </div>
-      </div>
-      <ul
+
+       </div>
+      {/* <ul
         tabIndex={0}
         className="menu menu-sm dropdown-content bg-base-100 rounded-box z-10 mt-3 w-52 p-2 shadow">
          <li>
         <NavLink to="/dashboard"className="  hidden lg:inline text-yellow-400 hover:text-white"> DashBoard</NavLink>
-      </li>
+      </li> */}
      
      
         <button onClick={handleLogOut} className='btn'>Sign Out</button> 
-      </ul>
+      {/* </ul> */}
     </div>
     </>
 
