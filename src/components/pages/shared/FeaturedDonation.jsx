@@ -32,7 +32,7 @@ const FeatureDonations = ({ donations, isLoading }) => {
             animate={{ opacity: 1, scale: 1 }}
             transition={{ delay: index * 0.1, duration: 0.4 }}
           >
-            <div className="max-w-sm rounded-2xl overflow-hidden shadow-xl bg-[#1a1a1a] hover:shadow-orange-600/40 transition-all duration-300 group">
+            <div className="max-w-sm  h-[400px] rounded-2xl overflow-hidden shadow-xl bg-[#1a1a1a] hover:shadow-orange-600/40 transition-all duration-300 group">
               <img
                 src={donation.imageURL}
                 alt={donation.title}

@@ -38,7 +38,7 @@ export default function DashboardLayout() {
     : "User Dashboard";
   const toggleSidebar = () => setIsSidebarOpen(!isSidebarOpen);
   return (
-    <div className="flex min-h-screen relative">
+    <div className="flex min-h-screen ">
       {/* ✅ Top Header for Small Screens */}
       <header className="lg:hidden fixed top-0 left-0 right-0 bg-yellow-600 text-white flex items-center justify-between px-4 py-3 shadow z-30">
         <div className="flex items-center gap-2">
@@ -50,11 +50,17 @@ export default function DashboardLayout() {
       </header>
 
       {/* Sidebar */}
-<aside
+{/* <aside
   className={`fixed lg:static top-16 lg:top-0 left-0 h-[calc(100%-4rem)] lg:h-screen z-40 transform ${
     isSidebarOpen ? "translate-x-0" : "-translate-x-full"
   } lg:translate-x-0 transition-transform duration-300 ease-in-out bg-[#1a1a1a] w-64 text-white p-4`}
+> */}
+<aside
+  className={`fixed lg:static top-16 lg:top-0 left-0  h-screen-full overflow-y-auto z-40 transform ${
+    isSidebarOpen ? "translate-x-0" : "-translate-x-full"
+  } lg:translate-x-0 transition-transform duration-300 ease-in-out bg-[#1a1a1a] w-64 text-white p-4`}
 >
+
 
           <div className="flex items-center space-x-2 mb-6 gap-4">
           <img src="https://i.ibb.co/1YKg3XcX/foodwaste2.png" alt="Site Logo" className="w-12 h-12 rounded-full" />
@@ -182,7 +188,7 @@ export default function DashboardLayout() {
         </nav>
       </aside>
 
-      <main className="flex-1 pt-16 lg:pt-6 p-4 bg-gray-50">
+      <main className="flex-1 pt-16 lg:pt-6 p-4 bg-gray-50 overflow-auto">
   <Outlet />
 </main>
 

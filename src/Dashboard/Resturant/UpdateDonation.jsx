@@ -18,7 +18,7 @@ const UpdateDonation = () => {
     queryFn: async () => {
       const res = await axiosSecure.get(`/donations/${id}`);
       const data = res.data;
-
+      
       setValue('title', data.title);
       setValue('foodType', data.foodType);
       setValue('quantity', data.quantity);
@@ -26,7 +26,8 @@ const UpdateDonation = () => {
       setValue('pickupEnd', data.pickupEnd?.slice(0, 16));
       setValue('location', data.location);
       setValue('restaurantName', data.restaurantName || '');
-      setValue('email', data.email || '');
+      setValue('email', data.
+restaurantEmail || '');
       return data;
     },
   });
