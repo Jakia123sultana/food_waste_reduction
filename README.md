@@ -6,7 +6,7 @@ A fully responsive MERN-stack frontend built with React, TailwindCSS, and TanSta
 
 ## 🌐 Live Website
 
-* **Live Link:** \[To be provided]
+* **Live Link:** \[reducefoodwaste.surge.sh]
 
 ## 💻 GitHub Repository
 
