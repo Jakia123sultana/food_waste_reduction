@@ -9,7 +9,7 @@ A fully responsive MERN-stack frontend built with React, TailwindCSS, and TanSta
 
 ## 💻 GitHub Repository
 
-* **Client Side:** \[[GitHub Client Repo Link](https://github.com/Programming-Hero-Web-Course4/b11a12-client-side-Jakia123sultana/)]
+* **Client Side:** \[[GitHub Client Repo Link](https://github.com/Jakia123sultana/food_waste_reduction)]
 
 ---
 
@@ -88,3 +88,18 @@ src/
 ---
 
 > Built with ❤️ using React + Tailwind to empower local communities and reduce food waste.
+
+---
+## 🔧 Installation & Setup Instructions
+
+Follow these steps to run the Food Waste Reduction project locally on your machine.
+
+### 1. Clone the repository  
+```bash
+git clone https://github.com/Jakia123sultana/food_waste_reduction.git
+cd food_waste_reduction
+npm install
+npm run dev
+
+
+
