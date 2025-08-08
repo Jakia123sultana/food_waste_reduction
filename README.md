@@ -65,6 +65,19 @@ src/
 
 ```
 
+## 📦 Dependencies
+
+The project uses the following main dependencies:
+
+- **React** – Frontend UI library  
+- **Tailwind CSS** – Utility-first CSS framework for styling  
+- **DaisyUI** – Tailwind CSS component library  
+- **Firebase** – Backend services including authentication and database  
+- **React Router DOM** – Client-side routing  
+- **Axios** (if used) – For HTTP requests  
+- **Vite** – Build tool and development server  
+
+*(See the full list of dependencies in `package.json`)*
 
 
 
