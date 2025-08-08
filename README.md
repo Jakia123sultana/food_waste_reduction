@@ -77,7 +77,7 @@ The project uses the following main dependencies:
 - **Axios** (if used) – For HTTP requests  
 - **Vite** – Build tool and development server  
 
-*(See the full list of dependencies in `package.json`)*
+
 
 
 
