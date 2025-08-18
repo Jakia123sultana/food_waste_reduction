@@ -97,7 +97,7 @@ export default function CommunityStories() {
             return (
               <div
                 key={r._id}
-                className={`flex-shrink-0 w-[260px] sm:w-[280px] md:w-[300px] transition-all duration-[1200ms] ease-in-out transform ${scaleClass} bg-white p-6 rounded-xl shadow-lg flex flex-col items-start gap-4`}
+                className={`flex-shrink-0 w-[260px] sm:w-[280px] md:w-[260px] transition-all duration-[1200ms] ease-in-out transform ${scaleClass} bg-white p-6 rounded-xl shadow-lg flex flex-col items-start gap-4`}
               >
                 <img
                   src={r.userPhoto}

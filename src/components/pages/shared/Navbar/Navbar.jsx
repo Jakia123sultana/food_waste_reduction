@@ -124,10 +124,10 @@ export default function Navbar() {
         </ul>
 
         {/* Mobile dropdown */}
-        <div className="dropdown lg:hidden">
+<div className="relative dropdown lg:hidden">
   <div
     tabIndex={0}
-    className="btn btn-ghost bg-white dark:bg-gray-800 text-gray-800 dark:text-gray-200"
+    className="btn btn-ghost bg-white dark:bg-white text-gray-800 dark:text-gray-800"
   >
     <svg
       xmlns="http://www.w3.org/2000/svg"
@@ -144,16 +144,17 @@ export default function Navbar() {
       />
     </svg>
   </div>
+
   <ul
     tabIndex={0}
-    className="menu menu-sm dropdown-content mt-3 z-10 p-2 shadow bg-white dark:bg-white rounded-box w-52"
+    className="menu menu-sm dropdown-content absolute right-0 mt-2 z-50 p-2 shadow-lg bg-white dark:bg-gray-800 rounded-lg w-48"
   >
     {links}
     {user ? (
       <li>
         <button
           onClick={handleLogOut}
-          className="btn btn-sm  text-black dark:bg-white"
+          className="btn btn-sm w-full text-black dark:text-white bg-white dark:bg-gray-700"
         >
           Sign Out
         </button>
@@ -161,12 +162,18 @@ export default function Navbar() {
     ) : (
       <>
         <li>
-          <Link to="/login" className="text-black dark:text-black">
+          <Link
+            to="/login"
+            className="text-black dark:text-white w-full block px-2 py-1"
+          >
             Login
           </Link>
         </li>
         <li>
-          <Link to="/register" className="text-black dark:text-black">
+          <Link
+            to="/register"
+            className="text-black dark:text-white w-full block px-2 py-1"
+          >
             Register
           </Link>
         </li>
@@ -174,6 +181,7 @@ export default function Navbar() {
     )}
   </ul>
 </div>
+
 
 
         {/* User Avatar + Sign Out */}
