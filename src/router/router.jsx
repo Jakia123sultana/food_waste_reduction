@@ -38,6 +38,8 @@ import UpdateDonation from "../Dashboard/Resturant/updateDonation";
 import DonationStats from "../Dashboard/Resturant/DonationStats";
 import Forbidden from "../Forbidden/Forbidden";
 import ErrorPage from "../components/pages/ErrorPage";
+import ContactUs from "../components/pages/shared/ContactUs";
+import AboutUs from "../components/pages/shared/AboutUs";
 const stripePromise = loadStripe("pk_test_51RfiORBHGNpz4g3I9s5MtjAQEEGobnlmtGV6XpTP6J97PGGOSj0qdu8McIQLYeVCZzviVxTcmy8uDkixjjLSDVFi000ArB77tb");
 
 export const router = createBrowserRouter([
@@ -52,6 +54,14 @@ export const router = createBrowserRouter([
         {
         path: "login",
         Component: Login,
+      },
+           {
+        path: "contact",
+        Component:ContactUs,
+      },
+          {
+        path: "aboutus",
+        element:<div className="mx-auto max-w-[90%]"><AboutUs/></div>,
       },
       {
         path: "register",

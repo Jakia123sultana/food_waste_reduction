@@ -6,7 +6,7 @@ const RootLayout = () => {
   return (
     <>
       <Navbar />
-      <div className="mx-auto max-w-7xl mt-4">
+      <div className="mx-auto ">
         <Outlet />
       </div>
       <Footer/>
